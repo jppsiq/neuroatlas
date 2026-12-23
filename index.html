@@ -1276,22 +1276,32 @@ i.e2,.e2>i{background:var(--f2v)}i.e1,.e1>i{background:var(--f2a)}i.e0,.e0>i{bac
 }
 @media (min-width:1300px){body.q5-ler:not(.q5-lista) .q5-ind{display:block}}
 /* ===== 7f. VISITA GUIADA ===== */
-.t5-porta{width:min(780px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:26px 28px 24px;overflow:auto;border:1px solid var(--linha-forte);border-radius:16px;background:var(--folha);color:var(--tinta)}
+.t5-porta{width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:26px 28px 24px;overflow:auto;border:1px solid var(--linha-forte);border-radius:16px;background:var(--folha);color:var(--tinta)}
 .t5-porta::backdrop{background:rgba(13,20,17,.55)}
 .t5-porta h2{margin:0 0 6px;font:600 1.75rem/1.2 var(--fonte-titulo)}.t5-porta>p{margin:0 0 18px;max-width:64ch;color:var(--grafite);line-height:1.55}
-.t5-exp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.t5-exp{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .t5-exp button{display:flex;flex-direction:column;gap:2px;padding:10px 12px 12px;border:1px solid var(--linha-forte);border-radius:12px;background:none;color:var(--tinta);text-align:left;cursor:pointer}
 .t5-exp button:hover{border-color:var(--area);background:var(--area-6)}.t5-exp b{font-size:.9375rem}.t5-exp small{font-size:.8125rem;line-height:1.35;color:var(--grafite)}
 .t5-arte{display:grid;place-items:center;height:112px;margin-bottom:8px;border-radius:8px;overflow:hidden;background:var(--papel)}
 .t5-arte svg{width:100%;height:112px;padding:5px}.t5-arte.rm{background:#000}.t5-arte canvas{height:112px;width:auto;max-width:100%;object-fit:contain}
 .t5-arte .ce{fill:var(--q4-tec)}.t5-arte .cb{fill:var(--q4-cb)}.t5-arte .tr{fill:var(--q4-tr)}.t5-arte .s1{fill:var(--q4-s1)}.t5-arte .s2{fill:var(--q4-s2)}.t5-arte .sb{fill:#000;fill-opacity:.13}.t5-arte .re{stroke:var(--folha);stroke-width:4}
 .t5-ac{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
-.t5-luz{position:fixed;z-index:70;border:2px solid var(--ambar);border-radius:12px;box-shadow:0 0 0 200vmax rgba(13,20,17,.5);pointer-events:none}
+.t5-luz{position:fixed;z-index:70;border:2px solid var(--ambar);border-radius:12px;box-shadow:0 0 0 200vmax rgba(13,20,17,.34);pointer-events:none}
 .t5-card{position:fixed;z-index:71;width:min(372px,calc(100vw - 20px));padding:14px 18px 16px;border:1px solid var(--linha-forte);border-radius:14px;background:var(--folha);box-shadow:0 18px 44px -16px rgba(0,0,0,.5)}
 .t5-cab{display:flex;justify-content:space-between;margin-bottom:8px;font-size:.8125rem;font-weight:600;color:var(--area-texto)}.t5-cab .tab-num{font-weight:400;color:var(--cinza-texto)}
 .t5-card .f2-vpts i{flex:1;width:auto}.t5-card h3{margin:11px 0 4px;font:600 1.1875rem/1.25 var(--fonte-titulo);outline:0}.t5-card p{margin:0 0 13px;font-size:.9375rem;line-height:1.5}
 .t5-card input[type=range]{width:100%;margin:0 0 12px}.t5-card .linha{gap:7px}.t5-sai{margin-left:auto}.t5-fim{display:grid;gap:7px}.t5-fim .btn{justify-content:center}
 @media (prefers-reduced-motion:no-preference){.t5-card,.t5-luz{transition:left .25s,top .25s,width .25s,height .25s}}
+.marca{cursor:pointer}.t5-tx{display:grid;gap:2px;align-content:start}
+.t5-cont{display:grid;gap:2px;width:100%;margin:0 0 12px;padding:12px 16px;border:1px solid var(--area-35);border-radius:12px;background:var(--area-10);color:var(--tinta);text-align:left;cursor:pointer}.t5-cont:hover{border-color:var(--area)}.t5-cont span{font-size:.875rem;color:var(--grafite)}
+.t5-arte{height:100px}.t5-arte svg{height:100px}.t5-arte canvas{height:100px}
+.t5-luz span{display:none}
+.t5-luz.tocar span{display:block;position:absolute;left:0;bottom:calc(100% + 5px);padding:3px 9px;border-radius:7px;background:var(--ambar);color:#17201C;font-size:.8125rem;font-weight:600;white-space:nowrap}
+.t5-luz.emb span{bottom:auto!important;top:calc(100% + 5px)}.t5-luz.dir span{left:auto!important;right:0}
+@media (prefers-reduced-motion:no-preference){.t5-luz.tocar::after{content:"";position:absolute;inset:-3px;border:3px solid var(--ambar);border-radius:14px;animation:t5p 1.5s ease-out infinite}@keyframes t5p{from{opacity:.9;transform:none}to{opacity:0;inset:-15px}}
+.t5-card.aceno{animation:t5a .38s}@keyframes t5a{25%{transform:translateX(-7px)}60%{transform:translateX(6px)}}}
+.t5-card.aceno{border-color:var(--ambar)}
+.t5-luz.claro{box-shadow:none}
 
 /* ===== 8. TELAS MENORES ===== */
 @media (max-width:1180px){
@@ -1461,6 +1471,8 @@ i.e2,.e2>i{background:var(--f2v)}i.e1,.e1>i{background:var(--f2a)}i.e0,.e0>i{bac
 }
 @media (max-width:860px){body.q5-ler:has(.ficha.aberto,.painel.aberto) :is(.topo){background:none;border-color:transparent;pointer-events:none}body.q5-ler:has(.ficha.aberto,.painel.aberto) .topo-in{visibility:hidden}body.q5-ler .topo>:not(.topo-in){pointer-events:auto}
   .t5-arte,.t5-arte svg,.t5-arte canvas{height:58px}.t5-arte{margin-bottom:5px}.t5-exp button{padding:7px 9px 9px}.t5-porta>p{margin-bottom:12px;font-size:.9375rem}.t5-ac{margin-top:13px;gap:7px}.t5-ac .btn{min-height:44px}}
+@media (max-width:860px){.t5-exp{grid-template-columns:1fr}.t5-exp button{flex-direction:row;align-items:center;gap:12px;padding:7px 10px 7px 7px}.t5-arte,.t5-arte svg,.t5-arte canvas{height:62px}.t5-arte{flex:0 0 84px;margin:0}
+.t5-ac{position:sticky;bottom:-18px;margin:12px -16px -18px;padding:10px 16px 14px;background:var(--folha);border-top:1px solid var(--linha);flex-wrap:nowrap}.t5-ac .btn{flex:1 1 0;padding-inline:8px}}
 </style>
 
 <div class="app" id="app">
@@ -8309,7 +8321,7 @@ function f2Vazia(){
     <button class="f2-porta" data-f2="continua"><b>${ja?"Continuar a trilha":"Quero aprender do começo"}</b><span>${ja&&r?`${P(r.nome)}. ${f2TextoPasso(r)}.`:"Nove blocos, dos grandes marcos às artérias, com teste e correção."}</span></button>
     <button class="f2-porta" data-f2="consulta"><b>Quero consultar</b><span>Busque uma estrutura, área de Brodmann, sintoma ou fármaco, ou toque no modelo.</span></button>
     <p>Muito consultadas:</p><div class="linha">${["amigdala","accumbens","cingulo_subgenual","locus_coeruleus","caudado"].map(a=>`<button class="btn sm" data-ir="${a}">${P(te.get(a).nome)}</button>`).join("")}</div>
-    <button class="f2-porta" data-f2="visita" data-i="0"><b>Conhecer o Neuroatlas</b><span>Visita guiada de 2 minutos: modelo, cortes, circuitos, fármacos e casos.</span></button>
+    <button class="f2-porta" data-f2="visita" data-i="0"><b>Conhecer o Neuroatlas</b><span>Visita guiada em que você mesmo clica: modelo, cortes, circuitos, fármacos e casos.</span></button>
     <p class="aviso">Selos de evidência: <span class="selo forte">forte</span> <span class="selo moderada">moderada</span> <span class="selo limitada">limitada</span> <span class="selo controversa">controversa</span>. Achados de neuroimagem são tendências de grupo, nunca marcadores diagnósticos.</p></div>`
 }
 function f2LigaCena(){
@@ -9177,7 +9189,7 @@ function pp(){
   let a=N("esquemaPainel"),e=N("modoCirc"),t=ze.get(h.circuito)||ao.get(h.farmaco),on=!!t&&!q4Rt();e.hidden=!on;ua.classList.toggle("com-circ",!!t);
   (q4Rt()||h.esquemaModo==="lado")&&(h.esquemaModo=q4Rt()?"3d":"esquema");let q=on&&h.esquemaModo==="esquema";a.hidden=!q;ua.classList.toggle("so-esquema",q);ua.classList.remove("com-esquema");
   N("q4Nav").hidden=!q;e.querySelectorAll("[data-q4m]").forEach(o=>o.setAttribute("aria-pressed",o.dataset.q4m===h.esquemaModo));bi();Ca();Ct();q?q4Pinta():a.innerHTML=""}
-function q4Sync(){let k=h.circuito?"c:"+h.circuito:h.farmaco?"f:"+h.farmaco:"";if(k===q4.s)return;let era=q4.s;q4.s=k;if(k&&k[0]==="c")return;if(k)h.esquemaModo=q4Rt()?"3d":"esquema";(k||era)&&pp()}
+function q4Sync(){let k=h.circuito?"c:"+h.circuito:h.farmaco?"f:"+h.farmaco:"";if(k===q4.s)return;let era=q4.s;q4.s=k;k&&t5.i==null&&Ht.set("ultimo",{...Ht.get("ultimo",{}),[k[0]]:k.slice(2)});if(k&&k[0]==="c")return;if(k)h.esquemaModo=q4Rt()?"3d":"esquema";(k||era)&&pp()}
 const q4Em3d=()=>{if(q5.on&&!rt()){q5Ler(!1,!0);return}q5.on&&q5Ler(!1);!rt()&&h.esquemaModo==="esquema"&&!(tt)&&tl("3d")};
 
 /* ================= FASE 4: Camadas =================
@@ -9230,6 +9242,9 @@ document.addEventListener("click",a=>{
   let s=N("corteEixo");s.value=e.dataset.c4corte;s.dispatchEvent(new Event("change"));s.value&&rt()&&f1Barra()});
 document.addEventListener("keydown",a=>{if(a.key==="Escape"&&!N("c4Menu").hidden){N("c4Menu").hidden=!0;N("c4Vista").setAttribute("aria-expanded","false");N("c4Vista").focus()}});
 
+/* no celular, o nome na lista de Camadas abre a ficha */
+document.addEventListener("click",a=>{rt()&&a.target.closest("#arvore [data-ir]")&&setTimeout(()=>_a("ficha"),0)});
+
 /* ================= FASE 5: leitura em tela cheia ================= */
 const q5={on:!1};
 function q5Ler(v,para3d){
@@ -9266,61 +9281,135 @@ function q5Liga(){
   matchMedia("(max-width:860px)").addEventListener("change",()=>q5Ler(!1))}
 
 /* ================= FASE 5: visita guiada =================
-   Cada parada abre a tela de verdade. Nada do que a visita abre entra no progresso. */
-const t5={i:null,tr:null,ver:null};
+   Quem conduz é a pessoa: cada passo destaca o botão de verdade e só avança quando ele é tocado.
+   Nada do que a visita abre entra no progresso. */
+const T5H=location.hash;
+const t5={i:null,l:[],tr:null,tm:0,rep:!1,ver:0};
+const t5Tq=()=>rt()?"Toque":"Clique",T5CAP=[
+ ["Modelo 3D",()=>Xn("camadas")],
+ ["Fichas",()=>{Xn("camadas");c4Escolhe("nucleos_base");rt()&&_a("painel")}],
+ ["Ressonância",()=>Xn("camadas")],["Circuitos",()=>Xn("camadas")],["Fármacos",()=>Xn("camadas")],["Estudo e casos",()=>Xn("camadas")],["Busca",()=>Xn("camadas")]];
+/* a: botão a tocar; v: o que fica destacado só para olhar; l: área livre para experimentar */
 const T5=[
- {c:"Modelo 3D",t:"Gire o cérebro",x:()=>rt()?"Arraste com um dedo para girar e use dois para aproximar. Tudo o que você vê pode ser tocado.":"Arraste para girar e use a roda do mouse para aproximar. Tudo o que você vê pode ser clicado.",f(){Yr("recentrar")}},
- {c:"Modelo 3D",t:"Escolha o que quer ver",x:()=>"Em Camadas, cada figura isola um grupo e deixa o córtex em vidro. Aqui estão só os núcleos da base.",f(){Xn("camadas");c4Escolhe("nucleos_base");rt()&&_a("painel")},a:"#c4Pecas"},
- {c:"Fichas",t:"Toque numa estrutura para abrir a ficha",x:()=>"São 108 fichas. As abas mostram onde fica, o que faz, com quem se liga, o que acontece na clínica e como treinar.",f(){vi("amigdala",{abrir:!0})},a:()=>rt()?"#ficha":".f2-abas,#fichaConteudo"},
- {c:"Fichas",t:"Leia em tela cheia",x:()=>rt()?"Toque em Tela cheia para a página ocupar o celular todo. Reduzir traz o modelo de volta.":"O botão Ler abre a página inteira, sem o modelo. Volte por Voltar ao modelo 3D ou pela tecla Esc.",f(){vi("amigdala",{abrir:!0});q5Ler(!0)},a:()=>rt()?"#ficha .gaveta-alca":"#q5Volta"},
- {c:"Ressonância",t:"Passe um corte pelo cérebro",x:()=>"Deslize aqui embaixo. A imagem anda junto, nos três planos, em T1, T2 ou tomografia.",f(){vi(null);mS({eixo:"coronal",pos:-8});bh(jt(qr),390,new I(-.62,.28,-.75));setTimeout(()=>h.corte.eixo&&mo(),q4Parado()?60:820)},r:1},
- {c:"Circuitos",t:"Circuitos contados em quadros",x:()=>"São 14 circuitos, uma ideia por imagem: a via, o que muda na doença, o sintoma e onde o remédio age. Avance pelos números.",f(){Xn("circuitos");pa("vias_dopaminergicas");q4Vai(1)},a:()=>rt()?"#q4Cel .q4-fig":"#esquemaPainel"},
- {c:"Fármacos",t:"De onde vem cada efeito",x:()=>"Em 32 fármacos e classes você vê o alvo na sinapse, onde ajuda e onde incomoda. Aqui, os efeitos adversos do haloperidol.",f(){Xn("receptores");ol("haloperidol");q4Vai(2)},a:()=>rt()?"#q4Cel":"#esquemaPainel"},
- {c:"Estudo",t:"Uma trilha em nove blocos",x:()=>"Dos grandes marcos às artérias. Você explora com os nomes, testa e revê o que errou no dia certo.",f(){Xn("estudo");rt()&&_a("painel")},a:".f2-trilha"},
- {c:"Estudo",t:"Onde é a lesão?",x:()=>"São 20 casos: você lê o quadro e marca o lugar no modelo ou no corte. Logo abaixo estão os casos de psiquiatria e os roteiros para o GT.",f(){Xn("estudo");rt()&&_a("painel")},a:".f3-les",rola:1},
- {c:"Atalhos",t:"Busque do jeito que você pensa",x:()=>"Escreva um sintoma, um transtorno, um fármaco ou uma área de Brodmann. Em cada ficha você também pode anotar, gerar PDF e levar para o Anki.",f(){Xn("camadas")},a:".busca"}
+ {c:0,t:"Gire o cérebro",x:()=>rt()?"Arraste com um dedo para girar e use dois para aproximar. Experimente e depois siga.":"Arraste para girar e use a roda do mouse para aproximar. Experimente e depois siga.",l:"#cena canvas"},
+ {c:0,cel:1,t:"Abra Camadas",x:()=>"Toque em Camadas, na barra de baixo. É ali que você escolhe o que aparece no modelo.",a:"#t-camadas"},
+ {c:0,t:"Isole um grupo",x:()=>`${t5Tq()} em Núcleos da base. O córtex vira vidro e só eles ficam.`,a:'[data-c4="nucleos_base"]'},
+ {c:1,t:"Abra uma ficha",x:()=>`Estas são as estruturas do grupo. ${t5Tq()} em Putâmen, na lista. Tocar direto no modelo também abre a ficha.`,a:'#arvore [data-ir="putamen"]'},
+ {c:1,t:"Troque de aba",x:()=>`A ficha abre em Onde está. As outras abas mostram a função, as conexões e o treino. ${t5Tq()} em Clínica.`,a:"#f2t-cli"},
+ {c:1,t:"Leia em tela cheia",x:()=>`Para ler sem o modelo ao lado, ${t5Tq().toLowerCase()} em ${rt()?"Tela cheia":"Ler em tela cheia"}.`,a:()=>rt()?"#ficha .gaveta-alca [data-q5]":".q5-linha button"},
+ {c:1,t:"Volte ao modelo",x:()=>`A página ocupa a tela toda. ${t5Tq()} em ${rt()?"Reduzir":"Voltar ao modelo 3D"} para trazer o cérebro de volta.`,a:()=>rt()?"#ficha .gaveta-alca [data-q5]":"#q5Volta"},
+ {c:2,cel:1,t:"Volte a Camadas",x:()=>"Os cortes também ficam aqui. Toque em Camadas.",a:"#t-camadas"},
+ {c:2,t:"Faça um corte",x:()=>`${t5Tq()} em Coronal para abrir a ressonância dentro do modelo.`,a:'[data-c4corte="coronal"]'},
+ {c:2,t:"Ande pelo cérebro",x:()=>"Arraste a barra de Posição e veja a imagem mudar. Logo abaixo você troca entre T1, T2 e tomografia.",l:"#c4CorteOp",canto:1},
+ {c:3,t:"Vá aos circuitos",x:()=>`${t5Tq()} em Circuitos${rt()?", na barra de baixo":", no topo"}.`,a:"#t-circuitos"},
+ {c:3,t:"Escolha um circuito",x:()=>`São 14. ${t5Tq()} em Vias dopaminérgicas.`,a:'[data-circ="vias_dopaminergicas"].circ-item'},
+ {c:3,t:"Passe para o próximo quadro",x:()=>`Cada circuito é contado em quadros, uma ideia por imagem. ${t5Tq()} em 2, Psicose.`,a:'[data-q4i="1"]'},
+ {c:3,t:"Leia o quadro",x:()=>"A cor e a seta mostram o que está a mais ou a menos, e o sintoma fica ao lado da região. Tocar num rótulo conta o papel da estrutura.",v:()=>rt()?"#q4Fig":"#esquemaPainel"},
+ {c:4,t:"Vá aos fármacos",x:()=>`${t5Tq()} em Fármacos.`,a:"#t-receptores"},
+ {c:4,t:"Escolha um fármaco",x:()=>`São 32 fármacos e classes. ${t5Tq()} em Haloperidol.`,a:'.farm-item[data-farm="haloperidol"]'},
+ {c:4,t:"Veja de onde vem o efeito adverso",x:()=>`O primeiro quadro mostra o alvo na sinapse. ${t5Tq()} em 3, Onde incomoda.`,a:'[data-q4i="2"]'},
+ {c:4,t:"Efeito ligado ao lugar",x:()=>"Cada rótulo liga um efeito à região de onde ele nasce. O quadro Onde ajuda faz o mesmo com o benefício.",v:()=>rt()?"#q4Fig":"#esquemaPainel"},
+ {c:5,t:"Vá ao estudo",x:()=>`${t5Tq()} em Estudo.`,a:"#t-estudo"},
+ {c:5,t:"A trilha",x:()=>"São nove blocos, dos grandes marcos às artérias. Em Explorar você vê com os nomes; em Testar, sem eles. O que errou volta no dia certo.",v:".f2-trilha"},
+ {c:5,t:"Onde é a lesão?",x:()=>"São 20 casos: você lê o quadro e marca o lugar. Logo abaixo ficam os casos de psiquiatria e os roteiros para o GT.",v:".f3-les"},
+ {c:6,t:"Busque do jeito que você pensa",x:()=>"Escreva medo na busca. Ela entende sintoma, transtorno, fármaco e área de Brodmann.",l:".busca",faz(){let b=N("busca");b.value="medo";b.dispatchEvent(new Event("input",{bubbles:!0}))}}
 ];
-const T5C=[["Modelo 3D","Gire, isole e disseque",0],["Fichas","108 estruturas, com leitura em tela cheia",2],["Ressonância","Cortes em T1, T2 e tomografia",4],["Circuitos","14 circuitos contados em quadros",5],["Fármacos","Do receptor ao efeito",6],["Estudo e casos","Trilha, revisão e casos de lesão",7]];
+const t5Sel=v=>{let q=typeof v==="function"?v():v,l=q?[...document.querySelectorAll(q)]:[];return l.find(e=>e.offsetParent||e.getClientRects().length)||null};
+
+/* ---------- a caixa de entrada ---------- */
+const T5P=[
+ ["modelo","Modelo 3D","Gire o cérebro, isole um grupo ou retire camadas, como numa dissecção.",0],
+ ["fichas","Fichas","108 estruturas: onde fica, o que faz, com quem se liga e o que adoece.",1],
+ ["rm","Ressonância","Passe cortes nos três planos, em T1, T2 e tomografia.",2],
+ ["circuitos","Circuitos","14 circuitos contados em quadros: a via, a doença, o sintoma e o remédio.",3],
+ ["farmacos","Fármacos","32 fármacos e classes: o alvo na sinapse, onde ajuda e onde incomoda.",4],
+ ["trilha","Trilha de estudo","Nove blocos para explorar, testar e rever o que errou.",5],
+ ["casos","Casos clínicos","Onde é a lesão? 20 casos para marcar no cérebro e 7 de psiquiatria.",5],
+ ["gt","Roteiros para o GT","Um circuito vira slides, com caso, quadros e perguntas para o grupo.",5]];
 function t5Arte(k){
-  if(k===0)return c4Figura("tudo");if(k===2)return c4Figura("limbico");if(k===5)return`<svg viewBox="70 60 560 470" aria-hidden="true">${q4Svg(Q4.vias_dopaminergicas.q[0],new Set).svg}</svg>`;
-  if(k===6)return q4Sinapse({nt:"dopamina",alvo:"D2",onde:"rec",acao:"antagonista",far:"",lib:2,sinal:null,leg:""}).replace(/role="img" aria-label="[^"]*"/,'aria-hidden="true"').replace(/<text[\s\S]*?<\/text>/g,"");if(k===7)return c4Figura("cortex");return""}
-function t5Porta(){
-  let d=N("t5Porta");d||(d=document.createElement("dialog"),d.id="t5Porta",d.className="t5-porta",d.setAttribute("aria-labelledby","t5T"),document.body.appendChild(d),d.addEventListener("cancel",()=>Ht.set("visita",Date.now())));
-  d.innerHTML=`<h2 id="t5T">Bem-vindo ao Neuroatlas Clínico</h2><p>Neuroanatomia para a psiquiatria: do lugar no cérebro ao circuito, ao sintoma e ao remédio. Toque no que quer conhecer ou faça a visita inteira.</p>
-    <div class="t5-exp">${T5C.map(([n,s,k])=>`<button data-t5="${k}"><span class="t5-arte${k===4?" rm":""}">${t5Arte(k)}</span><b>${n}</b><small>${s}</small></button>`).join("")}</div>
-    <div class="t5-ac"><button class="btn on" data-t5="0" autofocus>Fazer a visita, cerca de 2 minutos</button><button class="btn ghost" data-t5="fora">Entrar direto</button></div>`;
+  let q=(v,vb)=>`<svg viewBox="${vb}" aria-hidden="true">${q4Svg(v,new Set).svg}</svg>`;
+  return{modelo:()=>c4Figura("tudo"),fichas:()=>c4Figura("limbico"),rm:()=>"",circuitos:()=>q(Q4.vias_dopaminergicas.q[0],"70 60 560 470"),gt:()=>q(Q4.cstc.q[1],"96 20 624 580"),trilha:()=>c4Figura("cortex"),casos:()=>c4Figura("arterias"),
+    farmacos:()=>q4Sinapse({nt:"dopamina",alvo:"D2",onde:"rec",acao:"antagonista",far:"",lib:2,sinal:null,leg:""}).replace(/role="img" aria-label="[^"]*"/,'aria-hidden="true"').replace(/<text[\s\S]*?<\/text>/g,"")}[k]()}
+function t5Porta(modo){
+  let d=N("t5Porta"),pri=modo==="primeira";d||(d=document.createElement("dialog"),d.id="t5Porta",d.className="t5-porta",d.setAttribute("aria-labelledby","t5T"),document.body.appendChild(d),d.addEventListener("close",()=>Ht.set("visita",Date.now())));
+  let r=!pri&&Object.keys(Ut).length?f2Atual():null;
+  d.innerHTML=`<h2 id="t5T">${pri?"Bem-vindo ao Neuroatlas Clínico":modo==="fim"?"Pronto. Por onde quer começar?":"O que você quer explorar hoje?"}</h2>
+    <p>${pri?"Neuroanatomia para a psiquiatria: do lugar no cérebro ao circuito, ao sintoma e ao remédio. Toque numa função para aprender a usá-la ou faça a visita inteira.":"Toque numa função para ir direto a ela."}</p>
+    ${r?`<button class="t5-cont" data-t5ir="continua"><b>Continuar a trilha</b><span>${P(r.nome)}. ${f2TextoPasso(r)}.</span></button>`:""}
+    <div class="t5-exp">${T5P.map(([k,n,s,c])=>`<button ${pri?`data-t5c="${c}"`:`data-t5ir="${k}"`}><span class="t5-arte${k==="rm"?" rm":""}">${t5Arte(k)}</span><span class="t5-tx"><b>${n}</b><small>${s}</small></span></button>`).join("")}</div>
+    <div class="t5-ac">${pri?'<button class="btn on" data-t5="0" autofocus>Fazer a visita inteira</button><button class="btn ghost" data-t5="fora">Entrar sem visita</button>':`<button class="btn on" data-t5="fora" autofocus>Explorar livremente</button><button class="btn ghost" data-t5="0">${modo==="fim"?"Refazer a visita":"Fazer a visita guiada"}</button>`}</div>`;
   try{let c=nh(Sp("coronal",-6,2),new Set(Jn("hipocampo").map(x=>jr.get(x))),null);d.querySelector(".rm").appendChild(c)}catch{}
-  d.open||d.showModal()}
+  d.open||d.showModal();d.scrollTop=0}
+function t5Rola(sel){let e=document.querySelector(sel);e&&(e=e.closest(".grupo")||e)&&e.scrollIntoView({block:"start"})}
+function t5Ir(k){
+  t5Limpa();let u=Ht.get("ultimo",{}),cel=rt(),pn=()=>cel&&_a("painel");
+  if(k==="modelo"){Xn("camadas");pn()}
+  else if(k==="fichas")Pc(!0);
+  else if(k==="rm"){Xn("camadas");mS({eixo:"coronal",pos:-8});bh(jt(qr),390,new I(-.62,.28,-.75));setTimeout(()=>h.corte.eixo&&mo(),q4Parado()?60:820)}
+  else if(k==="circuitos"){Xn("circuitos");cel?pn():pa(ze.has(u.c)?u.c:"vias_dopaminergicas")}
+  else if(k==="farmacos"){Xn("receptores");cel?pn():ol(ao.has(u.f)?u.f:"haloperidol")}
+  else{Xn("estudo");if(k==="continua"){document.querySelector('[data-f2="continua"]')?.click();return}pn();let s={casos:".f3-les",gt:"#gtCirc"}[k];s&&setTimeout(()=>t5Rola(s),cel?320:60)}}
+
+/* ---------- os passos ---------- */
 function t5Limpa(){
   let s=N("corteEixo");s.value&&(s.value="",s.dispatchEvent(new Event("change")));q5Ler(!1);h.circuito&&pa(null);h.farmaco&&ol(null);h.sel&&vi(null);
-  c4Tudo()?Yr("recentrar"):c4Escolhe("tudo");rt()&&_a(null)}
+  q4.k="";let b=N("busca");b.value&&(b.value="",b.dispatchEvent(new Event("input",{bubbles:!0})));c4Tudo()?Yr("recentrar"):c4Escolhe("tudo");rt()&&_a(null)}
 function t5Fim(limpa){
-  if(t5.i==null)return;t5.i=null;["t5Card","t5Luz"].forEach(k=>N(k)&&N(k).remove());document.body.classList.remove("t5-on");Ht.set("visita",Date.now());
+  if(t5.i==null)return;t5.i=null;clearInterval(t5.tm);["t5Card","t5Luz"].forEach(k=>N(k)&&N(k).remove());document.body.classList.remove("t5-on");Ht.set("visita",Date.now());
   if(limpa){t5Limpa();Xn("camadas")}f1.trilha=t5.tr||f1.trilha;f1.pronto=!0;f1Nav()}
-function t5Vai(i){
-  if(t5.i==null){ce&&Ba();t5.tr=f1.trilha.slice();f1.pronto=!1;document.body.classList.add("t5-on");let l=document.createElement("div");l.id="t5Luz";l.className="t5-luz";document.body.appendChild(l);let c=document.createElement("section");c.id="t5Card";c.className="t5-card";c.setAttribute("role","dialog");c.setAttribute("aria-label","Visita guiada");document.body.appendChild(c)}
-  t5.i=i;t5Limpa();let c=N("t5Card"),fim=i>=T5.length;
-  if(fim){Xn("camadas");c.innerHTML=`<h3 tabindex="-1">Por onde quer começar?</h3><p>Para rever a visita, abra “Conhecer o Neuroatlas”, na página inicial da ficha.</p><div class="t5-fim"><button class="btn on" data-t5="trilha">Aprender do começo, na trilha</button><button class="btn" data-t5="circ">Ver os circuitos</button><button class="btn" data-t5="fim">Explorar o modelo</button></div>`}
-  else{let s=T5[i];s.f();c.innerHTML=`<div class="t5-cab"><span>${s.c}</span><span class="tab-num">${i+1} de ${T5.length}</span></div><div class="f2-vpts" aria-hidden="true">${T5.map((_,k)=>`<i class="${k<=i?"on":""}"></i>`).join("")}</div><h3 tabindex="-1">${s.t}</h3><p>${s.x()}</p>${s.r?`<input type="range" id="t5R" min="-70" max="50" value="${h.corte.pos}" aria-label="Posição do corte">`:""}<div class="linha"><button class="btn on" data-t5="${i+1}">${i===T5.length-1?"Terminar":"Próximo"}</button>${i?`<button class="btn" data-t5="${i-1}">Voltar</button>`:""}<button class="btn ghost t5-sai" data-t5="fim">Sair da visita</button></div>`;
-    let r=N("t5R");r&&(r.oninput=()=>hi(+r.value-h.corte.pos))}
-  t5Poe(!0);clearTimeout(t5.ver);t5.ver=setTimeout(()=>t5Poe(!0),380);c.querySelector("h3").focus({preventScroll:!0})}
-function t5Poe(rola){
-  if(t5.i==null)return;let s=T5[t5.i],c=N("t5Card"),l=N("t5Luz"),W=innerWidth,H=innerHeight,q=s&&(typeof s.a==="function"?s.a():s.a),e=q&&document.querySelector(q),cel=rt();
-  if(e&&rola&&s.rola){let p2=e.closest(".aba")||e.parentElement;while(p2&&p2.scrollHeight<=p2.clientHeight+2)p2=p2.parentElement;p2&&(p2.scrollTop+=e.getBoundingClientRect().top-p2.getBoundingClientRect().top-70)}
-  let b=e&&e.getBoundingClientRect(),cw=c.offsetWidth,ch=c.offsetHeight,nav=cel?N("t-camadas").closest(".tablist,[role=tablist]").getBoundingClientRect():null,pe=nav?nav.top-10:H-24,x,y;
-  if(!b||!b.width||b.bottom<0){l.style.cssText="display:none";let a=ua.getBoundingClientRect();x=cel?(W-cw)/2:s&&s.r?a.right-cw-14:a.left+(a.width-cw)/2;y=pe-ch}
-  else{let t=Math.max(4,b.top-5),z=Math.min(cel?nav.top-2:H-4,b.bottom+5),e0=Math.max(4,b.left-5),d=Math.min(W-4,b.right+5);if(z<t+10)z=t+10;l.style.cssText=`left:${e0}px;top:${t}px;width:${d-e0}px;height:${z-t}px`;
-    if(cel){x=(W-cw)/2;y=pe-z>=ch+8?z+10:t>=ch+18?t-ch-10:pe-ch}
-    else{y=Math.max(12,Math.min(H-ch-16,(t+z)/2-ch/2));if(W-d>=cw+24)x=d+14;else if(W-d>=cw-24)x=W-cw-10;else if(e0>=cw+24)x=e0-cw-14;else{x=Math.max(12,Math.min(W-cw-12,(e0+d-cw)/2));y=H-z>=ch+20?z+12:H-ch-20}}}
+function t5Abre(){
+  if(t5.i!=null)return;ce&&Ba();t5.l=T5.filter(s=>!s.cel||rt());t5.tr=f1.trilha.slice();f1.pronto=!1;t5.cel=rt();document.body.classList.add("t5-on");
+  let l=document.createElement("div");l.id="t5Luz";l.className="t5-luz";l.innerHTML="<span></span>";document.body.appendChild(l);
+  let c=document.createElement("section");c.id="t5Card";c.className="t5-card";c.setAttribute("role","dialog");c.setAttribute("aria-label","Visita guiada");document.body.appendChild(c);
+  t5.tm=setInterval(()=>t5Poe(),260)}
+/* ir a um passo qualquer: refaz, sem mostrar, os toques que levam até ele */
+async function t5Vai(i){
+  t5Abre();let v=++t5.ver;if(i>=t5.l.length){t5Fim(!0);t5Porta("fim");return}
+  t5.i=i;t5.rep=!0;let c=t5.l[i].c,k=t5.l.findIndex(s=>s.c===c);t5Limpa();T5CAP[c][1]();
+  for(;k<i;k++){let e=t5Sel(t5.l[k].a);if(e){e.click();await new Promise(r=>setTimeout(r,rt()?300:70));if(v!==t5.ver||t5.i==null)return}}
+  t5.rep=!1;t5Mostra()}
+function t5Segue(){let i=t5.i+1;i>=t5.l.length||t5.l[i].c!==t5.l[t5.i].c?t5Vai(i):(t5.i=i,t5Mostra())}
+function t5Mostra(){
+  let i=t5.i,s=t5.l[i],c=N("t5Card"),nc=T5CAP.length;t5.rep=!1;
+  c.innerHTML=`<div class="t5-cab"><span>${T5CAP[s.c][0]}</span><span class="tab-num">Parte ${s.c+1} de ${nc}</span></div><div class="f2-vpts" aria-hidden="true">${T5CAP.map((_,k)=>`<i class="${k<=s.c?"on":""}"></i>`).join("")}</div><h3 tabindex="-1">${s.t}</h3><p>${s.x()}</p><div class="linha">${s.a?`<button class="btn" data-t5="faz">Fazer por mim</button>`:`<button class="btn on" data-t5="segue">${i===t5.l.length-1?"Terminar":"Próximo"}</button>${s.faz?'<button class="btn" data-t5="faz">Fazer por mim</button>':""}`}${i?`<button class="btn ghost" data-t5="${i-1}">Voltar</button>`:""}<button class="btn ghost t5-sai" data-t5="fim">Sair</button></div>`;
+  let l=N("t5Luz");l.classList.toggle("tocar",!!s.a);l.classList.toggle("claro",!!s.l);l.firstChild.textContent=t5Tq()+" aqui";
+  t5.rolar=3;t5Poe();c.querySelector("h3").focus({preventScroll:!0})}
+function t5Poe(){
+  if(t5.i==null||t5.rep)return;if(t5.cel!==rt()){t5Fim(!0);return}
+  let s=t5.l[t5.i],c=N("t5Card"),l=N("t5Luz"),W=innerWidth,H=innerHeight,gira=s.l==="#cena canvas",e=gira?null:t5Sel(s.a||s.v||s.l),cel=rt();
+  if(e&&t5.rolar>0){t5.rolar--;let g=e.getBoundingClientRect(),q=s.v&&g.height>H*.5;q&&s.v!==".f2-trilha"&&e.id==="esquemaPainel"||e.scrollIntoView({block:q?"start":"center",inline:"nearest"})}
+  let b=e&&e.getBoundingClientRect(),cw=c.offsetWidth,ch=c.offsetHeight,nav=cel?N("t-camadas").closest("[role=tablist]").getBoundingClientRect():null,pe=nav?nav.top-10:H-24,x,y;
+  if(!b||!b.width||b.bottom<0||b.top>H-6){l.style.display="none";let a=ua.getBoundingClientRect();x=cel?(W-cw)/2:a.left+(a.width-cw)/2;y=pe-ch}
+  else{let naNav=cel&&b.top>=nav.top-4,t=Math.max(3,b.top-5),z=Math.min(cel&&!naNav?nav.top-2:H-3,b.bottom+5),e0=Math.max(3,b.left-5),d=Math.min(W-3,b.right+5);if(z<t+10)z=t+10;
+    l.style.cssText=`left:${e0}px;top:${t}px;width:${d-e0}px;height:${z-t}px`;l.classList.toggle("emb",t<44);l.classList.toggle("dir",e0>W-130);
+    let f=s.a?34:10;
+    if(cel){x=(W-cw)/2;y=t>=ch+f+8?t-ch-f:pe-z>=ch+f?z+f:pe-ch}
+    else{y=Math.max(12,Math.min(H-ch-16,(t+z)/2-ch/2));if(W-d>=cw+24)x=d+14;else if(W-d>=cw-24)x=W-cw-10;else if(e0>=cw+24)x=e0-cw-14;else{x=Math.max(12,Math.min(W-cw-12,(e0+d-cw)/2));y=H-z>=ch+20?z+f:H-ch-20}}}
+  s.faz&&cel&&(y=pe-ch);
+  if(s.canto&&!cel){let a=ua.getBoundingClientRect();x=a.right-cw-14;y=a.bottom-ch-14}
   c.style.left=Math.round(x)+"px";c.style.top=Math.round(y)+"px"}
-function f2Visita(i){i===null?t5Fim(!0):t5Porta()}
+function f2Visita(i){i===null?t5Fim(!0):t5Porta("primeira")}
 function f2VisFez(){}
 function t5Liga(){
   addEventListener("resize",()=>t5Poe());
-  document.addEventListener("click",e=>{let b=e.target.closest("[data-t5]");if(!b)return;let v=b.dataset.t5,d=N("t5Porta");d&&d.open&&d.close();
-    if(v==="fora")Ht.set("visita",Date.now());else if(v==="fim")t5Fim(!0);else if(v==="trilha"){t5Fim(!0);rt()||Xn("estudo");f2Explora(0)}else if(v==="circ"){t5Fim(!0);Xn("circuitos");rt()?_a("painel"):pa("vias_dopaminergicas")}else t5Vai(+v)});
-  document.addEventListener("keydown",e=>{if(t5.i==null||/INPUT/.test(document.activeElement.tagName))return;let k=e.key,n=k==="ArrowRight"?t5.i+1:k==="ArrowLeft"?t5.i-1:null;if(k!=="Escape"&&n===null)return;e.preventDefault();e.stopImmediatePropagation();k==="Escape"?t5Fim(!0):n>=0&&n<=T5.length&&t5Vai(n)},!0);
-  location.hash==="#visita"&&(history.replaceState(history.state,"",location.pathname),setTimeout(t5Porta,900))}
+  /* durante a visita só responde o que está destacado; o resto dá um aceno no cartão */
+  let livre=e=>{if(t5.i==null||t5.rep||!e.isTrusted&&!e.t5)return 1;let g=e.target,s=t5.l[t5.i];if(!g.closest||g.closest("#t5Card,#t5Porta"))return 1;let q=s.a||s.l,a=q&&(s.l?g.closest(s.l):t5Sel(q));return a&&(s.l||a.contains(g))?2:0};
+  for(let ev of["pointerdown","mousedown","click","dblclick"])document.addEventListener(ev,e=>{let r=livre(e);
+    if(!r){e.preventDefault();e.stopImmediatePropagation();if(ev==="click"){let c=N("t5Card");c.classList.remove("aceno");void c.offsetWidth;c.classList.add("aceno")}return}
+    if(r===2&&ev==="click"&&t5.l[t5.i].a){let v=t5.ver,i=t5.i;setTimeout(()=>{v===t5.ver&&t5.i===i&&t5Segue()},rt()?420:260)}},!0);
+  document.addEventListener("click",e=>{let b=e.target.closest("[data-t5],[data-t5c],[data-t5ir]");
+    if(!b){e.target.closest(".marca")&&t5.i==null&&t5Porta("volta");return}
+    let D=b.dataset,v=D.t5,d=N("t5Porta");d&&d.open&&d.close();
+    if(D.t5ir){t5Ir(D.t5ir);return}
+    if(D.t5c!=null){t5Abre();t5Vai(t5.l.findIndex(s=>s.c===+D.t5c));return}
+    if(v==="fora")return;if(v==="fim")t5Fim(!0);else if(v==="segue")t5Segue();
+    else if(v==="faz"&&t5.l[t5.i].faz)t5.l[t5.i].faz();
+    else if(v==="faz"){let e2=t5Sel(t5.l[t5.i].a);if(e2){e2.click();setTimeout(()=>t5.i!=null&&t5Segue(),rt()?420:260)}else t5Segue()}
+    else t5Vai(+v)});
+  document.addEventListener("keydown",e=>{if(t5.i==null||/INPUT/.test(document.activeElement.tagName)&&e.key!=="Escape")return;if(e.key==="Escape"){e.preventDefault();e.stopImmediatePropagation();t5Fim(!0)}else if(/^(Arrow|[a-z\\[\]]$)/i.test(e.key))e.stopImmediatePropagation()},!0);
+  let m=document.querySelector(".marca");m.title="Ver tudo o que há no Neuroatlas";
+  if(T5H==="#visita"){history.replaceState(history.state,"",location.pathname);setTimeout(()=>t5Porta("primeira"),700)}
+  else if(!T5H&&(Ht.get("visita",null)!==null||Object.keys(Ut).length||Ht.get("casos",null)))setTimeout(()=>{!ce&&!h.sel&&!h.circuito&&!h.farmaco&&t5.i==null&&t5Porta("volta")},500)}
 window.addEventListener("load",()=>{q5Liga();t5Liga()});
 
 /* a imagem em alta chega antes de ser pedida, quando a página já está parada */
