@@ -1,7 +1,7 @@
 /* NeuroAtlas sem internet. A versão muda a cada publicação; a nova só entra quando a pessoa aceita. */
-const V="neuroatlas-f86a05de7bb2",BASE=["/","/manifest.webmanifest","/favicon-32.png","/icon-192.png","/icon-512.png","/apple-touch-icon.png"],DEPOIS=["/dados/rm-t2.bin","/dados/rm-tc.bin"];
+const V="neuroatlas-06845d1ab8f8",BASE=["/","/manifest.webmanifest","/favicon-32.png","/icon-192.png","/icon-512.png","/apple-touch-icon.png"],DEPOIS=["/dados/t1-hd.b76cccc8.bin", "/dados/t2-hd.bc5289b0.bin", "/dados/tc-hd.2983758e.bin"];
 const busca=u=>fetch(new Request(u,{cache:"no-cache",credentials:"same-origin"})).then(r=>{if(!r.ok||r.redirected&&new URL(r.url).origin!==location.origin)throw new Error(u+" "+r.status);return r});
-self.addEventListener("install",e=>e.waitUntil((async()=>{const c=await caches.open(V);await Promise.all(BASE.map(async u=>c.put(u,await busca(u))));await Promise.allSettled(DEPOIS.map(async u=>c.put(u,await busca(u))))})()));
+self.addEventListener("install",e=>e.waitUntil((async()=>{const c=await caches.open(V);await Promise.all(BASE.map(async u=>c.put(u,await busca(u))));await Promise.allSettled(DEPOIS.map(async u=>c.put(u,await caches.match(u)||await busca(u))))})()));
 self.addEventListener("activate",e=>e.waitUntil((async()=>{for(const k of await caches.keys())k.startsWith("neuroatlas-")&&k!==V&&await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener("message",e=>{if(e.data==="entrar")self.skipWaiting()});
 self.addEventListener("fetch",e=>{
